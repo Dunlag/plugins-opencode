@@ -23,7 +23,7 @@ await caso("limpiar no toca texto normal", () => assert.equal(limpiar("Python us
 await caso("deja pasar una web normal", () => assert.equal(urlBloqueada("https://simonwillison.net/2025/Jun/16/x/", false), null));
 await caso("bloquea 127.0.0.1", () => assert.ok(urlBloqueada("http://127.0.0.1:8777/", false)));
 await caso("permite local si se pide", () => assert.equal(urlBloqueada("http://127.0.0.1:8777/", true), null));
-await caso("bloquea la red de casa (192.168.x)", () => assert.ok(urlBloqueada("http://192.168.86.62/", false)));
+await caso("bloquea la red de casa (192.168.x)", () => assert.ok(urlBloqueada("http://192.168.1.10/", false)));
 await caso("bloquea file://", () => assert.ok(urlBloqueada("file:///etc/passwd", false)));
 await caso("bloquea URL con muchos datos", () => assert.ok(urlBloqueada("https://x.com/?d=" + "a".repeat(250), false)));
 
