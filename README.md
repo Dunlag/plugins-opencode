@@ -25,6 +25,11 @@ opencode api get "/api/plugin?directory=$HOME"   # debe salir "escudo-web" con s
 node escudo-web/escudo-web.test.mjs escudo-web/escudo-web.js   # termina en APROBADO
 ```
 
+## Más
+
+- `docs/ia-local.md`: lo aprendido configurando la IA local (modelos, contexto, servicio, bots de Orca, seguridad).
+- `examenes/`: pruebas de programación a la IA local con su corrector y resultado.
+
 ## V2 Guard (paquete de terceros)
 
 [opencode-v2-guard](https://github.com/avkutuzov/opencode-v2-guard) tapa secretos y datos personales. Código de la 1.2.5 leído el 02/12/2026: no envía nada fuera, solo ejecuta `npm audit` tras un `npm install` y escribe su auditoría en `~/.local/share/opencode/guard/`.
