@@ -1,5 +1,16 @@
 # plugins-opencode
 
+**English** · [Español](#español)
+
+Custom plugins for OpenCode 2 and the security setup for local AI agents (LM Studio).
+
+- **escudo-web**: treats everything from the web as untrusted data. Before `webfetch`/`execute` it blocks local or private URLs, non-http(s) protocols and URLs carrying suspicious payloads (possible data leaks); after them it strips HTML comments and lines that look like instructions to the AI, and wraps the text in an "UNTRUSTED WEB CONTENT" notice. Tested (`node escudo-web/escudo-web.test.mjs escudo-web/escudo-web.js`).
+- `docs/ia-local.md`: lessons from running local models with OpenCode (context, compaction, service, security). In Spanish.
+
+License: MIT.
+
+## Español
+
 Plugins propios para OpenCode 2 y la configuración de seguridad de las IA locales (LM Studio en el sobremesa «chopper»).
 
 ## escudo-web
